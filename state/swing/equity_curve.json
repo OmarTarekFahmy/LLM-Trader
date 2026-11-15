@@ -1727,6 +1727,14 @@
       "cash": 63800.54,
       "benchmarkNav": 92920.09,
       "indexLevel": 52500.5
+    },
+    {
+      "timestamp": "2026-11-15T15:15:21.980+02:00",
+      "cycleId": "20261115T1515-swing-eod",
+      "nav": 92223.04,
+      "cash": 63800.54,
+      "benchmarkNav": 92365.58,
+      "indexLevel": 52187.19921875
     }
   ]
 }
