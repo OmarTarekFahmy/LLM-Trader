@@ -7818,6 +7818,63 @@
       "navAfter": 92223.04,
       "cash": 63800.54,
       "error": null
+    },
+    {
+      "cycleId": "20261203T1009-swing-trade",
+      "timestamp": "2026-12-03T10:09:53.583+02:00",
+      "mode": "trade",
+      "session": "market open",
+      "marketSummary": "91 quoted; 70/91 up over 5d; EGX30 51109 (5d 4.0%)",
+      "llmProvider": "gemini",
+      "llmModel": "gemini-flash-lite-latest",
+      "dataProvider": "yahoo",
+      "marketRead": "The EGX30 is showing solid upside momentum with a 4.0% 5-day gain. Our existing holding EAST has reached +15.6% unrealized profit after 34 days, offering a good spot to take profit, while COMI remains range-bound. We will trim EAST to lock in gains and hold COMI.",
+      "llmRaw": "{\n  \"marketRead\": \"The EGX30 is showing solid upside momentum with a 4.0% 5-day gain. Our existing holding EAST has reached +15.6% unrealized profit after 34 days, offering a good spot to take profit, while COMI remains range-bound. We will trim EAST to lock in gains and hold COMI.\",\n  \"actions\": [\n    {\n      \"ticker\": \"EAST\",\n      \"action\": \"sell\",\n      \"quantity\": 450,\n      \"rationale\": \"Locking in strong unrealized gains of +15.6% after holding for 34 trading days to free up cash and secure capital.\"\n    },\n    {\n      \"ticker\": \"COMI\",\n      \"action\": \"hold\",\n      \"quantity\": 0,\n      \"rationale\": \"Position is flat with a modest +0.6% gain; maintaining the holding as it consolidates near recent levels.\"\n    }\n  ]\n}",
+      "proposedActions": [
+        {
+          "ticker": "EAST",
+          "action": "sell",
+          "quantity": 450,
+          "rationale": "Locking in strong unrealized gains of +15.6% after holding for 34 trading days to free up cash and secure capital."
+        },
+        {
+          "ticker": "COMI",
+          "action": "hold",
+          "quantity": 0,
+          "rationale": "Position is flat with a modest +0.6% gain; maintaining the holding as it consolidates near recent levels."
+        }
+      ],
+      "guardrailAdjustments": [
+        {
+          "ticker": "EAST",
+          "action": "sell",
+          "proposedQty": 450,
+          "finalQty": 450,
+          "kind": "accepted",
+          "reason": "sell booked"
+        },
+        {
+          "ticker": "COMI",
+          "action": "hold",
+          "proposedQty": 0,
+          "finalQty": 0,
+          "kind": "accepted",
+          "reason": "hold — no trade"
+        }
+      ],
+      "executedActions": [
+        {
+          "ticker": "EAST",
+          "action": "sell",
+          "qty": 450,
+          "price": 33.900001525878906,
+          "fees": 15.26
+        }
+      ],
+      "navBefore": 91645.54,
+      "navAfter": 91630.28,
+      "cash": 79040.28,
+      "error": "openrouter: openrouter: nex-agi/nex-n2.5-mini:free is no longer available on OpenRouter: no provider serves this model anymore. See available models at https://openrouter.ai/models"
     }
   ]
 }

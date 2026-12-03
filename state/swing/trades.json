@@ -987,6 +987,19 @@
       "resultingCash": 63800.54,
       "resultingNav": 89305.54,
       "cycleId": "20261021T1357-swing-trade"
+    },
+    {
+      "timestamp": "2026-12-03T10:09:53.583+02:00",
+      "ticker": "EAST",
+      "action": "sell",
+      "qty": 450,
+      "price": 33.900001525878906,
+      "fees": 15.26,
+      "grossValue": 15255,
+      "netCashDelta": 15239.74,
+      "resultingCash": 79040.28,
+      "resultingNav": 91630.28,
+      "cycleId": "20261203T1009-swing-trade"
     }
   ]
 }

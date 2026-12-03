@@ -753,6 +753,45 @@
       "resultingCash": 49279.63,
       "resultingNav": 95171.13,
       "cycleId": "20261025T1329-sharia-trade"
+    },
+    {
+      "timestamp": "2026-12-03T10:09:53.583+02:00",
+      "ticker": "ICFC",
+      "action": "sell",
+      "qty": 550,
+      "price": 28,
+      "fees": 15.4,
+      "grossValue": 15400,
+      "netCashDelta": 15384.6,
+      "resultingCash": 64664.23,
+      "resultingNav": 100097.73,
+      "cycleId": "20261203T1009-sharia-trade"
+    },
+    {
+      "timestamp": "2026-12-03T10:09:53.583+02:00",
+      "ticker": "LCSW",
+      "action": "sell",
+      "qty": 350,
+      "price": 40.65999984741211,
+      "fees": 14.23,
+      "grossValue": 14231,
+      "netCashDelta": 14216.77,
+      "resultingCash": 78881,
+      "resultingNav": 100083.5,
+      "cycleId": "20261203T1009-sharia-trade"
+    },
+    {
+      "timestamp": "2026-12-03T10:09:53.583+02:00",
+      "ticker": "AMOC",
+      "action": "sell",
+      "qty": 850,
+      "price": 12.050000190734863,
+      "fees": 10.24,
+      "grossValue": 10242.5,
+      "netCashDelta": 10232.26,
+      "resultingCash": 89113.26,
+      "resultingNav": 100073.26,
+      "cycleId": "20261203T1009-sharia-trade"
     }
   ]
 }

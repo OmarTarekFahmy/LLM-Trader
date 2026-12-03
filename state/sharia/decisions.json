@@ -7307,6 +7307,105 @@
       "navAfter": 101286.13,
       "cash": 49279.63,
       "error": null
+    },
+    {
+      "cycleId": "20261203T1009-sharia-trade",
+      "timestamp": "2026-12-03T10:09:53.583+02:00",
+      "mode": "trade",
+      "session": "market open",
+      "marketSummary": "25 quoted; 15/25 up over 5d; EGX30 51109 (5d 2.2%)",
+      "llmProvider": "gemini",
+      "llmModel": "gemini-flash-lite-latest",
+      "dataProvider": "yahoo",
+      "marketRead": "The EGX30 continues to show healthy upside momentum, up 2.2% over the last 5 sessions and 7.5% over 20 days. Real Estate and Consumer sectors remain strong. We are taking profits on two of our winning positions (ICFC and LCSW) which have exceeded our swing targets, while exiting AMOC due to continued weakness and stopping our losses.",
+      "llmRaw": "{\n  \"marketRead\": \"The EGX30 continues to show healthy upside momentum, up 2.2% over the last 5 sessions and 7.5% over 20 days. Real Estate and Consumer sectors remain strong. We are taking profits on two of our winning positions (ICFC and LCSW) which have exceeded our swing targets, while exiting AMOC due to continued weakness and stopping our losses.\",\n  \"actions\": [\n    {\n      \"ticker\": \"ICFC\",\n      \"action\": \"sell\",\n      \"quantity\": 550,\n      \"rationale\": \"Taking profits after a strong 24% unrealized gain over 31 days, meeting our swing trading objectives.\"\n    },\n    {\n      \"ticker\": \"LCSW\",\n      \"action\": \"sell\",\n      \"quantity\": 350,\n      \"rationale\": \"Realizing profits following a 19.5% gain over 34 holding days to lock in performance.\"\n    },\n    {\n      \"ticker\": \"AMOC\",\n      \"action\": \"sell\",\n      \"quantity\": 850,\n      \"rationale\": \"Cutting losses as the position has dropped -11.8% and momentum remains negative, violating our risk management rules.\"\n    },\n    {\n      \"ticker\": \"ETRS\",\n      \"action\": \"hold\",\n      \"quantity\": 0,\n      \"rationale\": \"Position is showing a modest positive return of 3.2% and remains within our target holding range while consolidating.\"\n    }\n  ]\n}",
+      "proposedActions": [
+        {
+          "ticker": "ICFC",
+          "action": "sell",
+          "quantity": 550,
+          "rationale": "Taking profits after a strong 24% unrealized gain over 31 days, meeting our swing trading objectives."
+        },
+        {
+          "ticker": "LCSW",
+          "action": "sell",
+          "quantity": 350,
+          "rationale": "Realizing profits following a 19.5% gain over 34 holding days to lock in performance."
+        },
+        {
+          "ticker": "AMOC",
+          "action": "sell",
+          "quantity": 850,
+          "rationale": "Cutting losses as the position has dropped -11.8% and momentum remains negative, violating our risk management rules."
+        },
+        {
+          "ticker": "ETRS",
+          "action": "hold",
+          "quantity": 0,
+          "rationale": "Position is showing a modest positive return of 3.2% and remains within our target holding range while consolidating."
+        }
+      ],
+      "guardrailAdjustments": [
+        {
+          "ticker": "ICFC",
+          "action": "sell",
+          "proposedQty": 550,
+          "finalQty": 550,
+          "kind": "accepted",
+          "reason": "sell booked"
+        },
+        {
+          "ticker": "LCSW",
+          "action": "sell",
+          "proposedQty": 350,
+          "finalQty": 350,
+          "kind": "accepted",
+          "reason": "sell booked"
+        },
+        {
+          "ticker": "AMOC",
+          "action": "sell",
+          "proposedQty": 850,
+          "finalQty": 850,
+          "kind": "accepted",
+          "reason": "sell booked"
+        },
+        {
+          "ticker": "ETRS",
+          "action": "hold",
+          "proposedQty": 0,
+          "finalQty": 0,
+          "kind": "accepted",
+          "reason": "hold — no trade"
+        }
+      ],
+      "executedActions": [
+        {
+          "ticker": "ICFC",
+          "action": "sell",
+          "qty": 550,
+          "price": 28,
+          "fees": 15.4
+        },
+        {
+          "ticker": "LCSW",
+          "action": "sell",
+          "qty": 350,
+          "price": 40.65999984741211,
+          "fees": 14.23
+        },
+        {
+          "ticker": "AMOC",
+          "action": "sell",
+          "qty": 850,
+          "price": 12.050000190734863,
+          "fees": 10.24
+        }
+      ],
+      "navBefore": 100113.13,
+      "navAfter": 100073.26,
+      "cash": 89113.26,
+      "error": "openrouter: openrouter: nex-agi/nex-n2.5-mini:free is no longer available on OpenRouter: no provider serves this model anymore. See available models at https://openrouter.ai/models"
     }
   ]
 }

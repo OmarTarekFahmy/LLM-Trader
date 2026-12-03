@@ -1,33 +1,15 @@
 {
-  "cash": 49279.63,
+  "cash": 89113.26,
   "holdings": [
-    {
-      "ticker": "LCSW",
-      "qty": 350,
-      "avgCost": 34.03,
-      "openedAt": "2026-10-18T13:22:26.848+03:00"
-    },
     {
       "ticker": "ETRS",
       "qty": 1000,
       "avgCost": 10.62,
       "openedAt": "2026-10-18T13:35:32.430+03:00"
-    },
-    {
-      "ticker": "ICFC",
-      "qty": 550,
-      "avgCost": 22.58,
-      "openedAt": "2026-10-21T14:10:38.036+03:00"
-    },
-    {
-      "ticker": "AMOC",
-      "qty": 850,
-      "avgCost": 13.66,
-      "openedAt": "2026-10-21T14:10:38.036+03:00"
     }
   ],
-  "nav": 101286.13,
+  "nav": 100073.26,
   "inceptionDate": "2026-09-09T17:11:57.910+03:00",
   "inceptionBenchmarkIndexLevel": 56500.69921875,
-  "lastUpdated": "2026-11-15T15:25:55.952+02:00"
+  "lastUpdated": "2026-12-03T10:09:53.583+02:00"
 }

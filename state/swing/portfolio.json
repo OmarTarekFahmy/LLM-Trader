@@ -1,12 +1,6 @@
 {
-  "cash": 63800.54,
+  "cash": 79040.28,
   "holdings": [
-    {
-      "ticker": "EAST",
-      "qty": 450,
-      "avgCost": 29.33,
-      "openedAt": "2026-10-18T13:11:03.865+03:00"
-    },
     {
       "ticker": "COMI",
       "qty": 100,
@@ -14,8 +8,8 @@
       "openedAt": "2026-10-18T13:22:26.848+03:00"
     }
   ],
-  "nav": 92223.04,
+  "nav": 91630.28,
   "inceptionDate": "2026-09-09T15:58:08.799+03:00",
   "inceptionBenchmarkIndexLevel": 56500.69921875,
-  "lastUpdated": "2026-11-15T15:25:55.952+02:00"
+  "lastUpdated": "2026-12-03T10:09:53.583+02:00"
 }
