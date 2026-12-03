@@ -8570,6 +8570,25 @@
       "navAfter": 91397.09,
       "cash": 55829.59,
       "error": "openrouter: openrouter: nex-agi/nex-n2.5-mini:free is no longer available on OpenRouter: no provider serves this model anymore. See available models at https://openrouter.ai/models"
+    },
+    {
+      "cycleId": "20261203T1238-swing-trade",
+      "timestamp": "2026-12-03T12:38:46.897+02:00",
+      "mode": "trade",
+      "session": "market open",
+      "marketSummary": "91 quoted; 73/91 up over 5d; EGX30 51211 (5d 4.1%)",
+      "llmProvider": null,
+      "llmModel": null,
+      "dataProvider": "yahoo",
+      "marketRead": "No trade decision this cycle — LLM unavailable: openrouter: openrouter: nex-agi/nex-n2.5-mini:free is no longer available on OpenRouter: no provider serves this model anymore. See available models at https://openrouter.ai/models | gemini: gemini: This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later. | groq: groq: Request too large for model `openai/gpt-oss-120b` in organization `org_01m22zq47temtvdkfdg4h9wz9j` service tier `on_demand` on tokens per minute (TPM): Limit 8000, Requested 11380, please reduce your message size and try again. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing.",
+      "llmRaw": null,
+      "proposedActions": [],
+      "guardrailAdjustments": [],
+      "executedActions": [],
+      "navBefore": 91397.09,
+      "navAfter": 91397.09,
+      "cash": 55829.59,
+      "error": "LLM unavailable: openrouter: openrouter: nex-agi/nex-n2.5-mini:free is no longer available on OpenRouter: no provider serves this model anymore. See available models at https://openrouter.ai/models | gemini: gemini: This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later. | groq: groq: Request too large for model `openai/gpt-oss-120b` in organization `org_01m22zq47temtvdkfdg4h9wz9j` service tier `on_demand` on tokens per minute (TPM): Limit 8000, Requested 11380, please reduce your message size and try again. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing"
     }
   ]
 }
