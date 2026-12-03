@@ -7932,6 +7932,77 @@
       "navAfter": 91617.23,
       "cash": 65977.23,
       "error": "openrouter: openrouter: nex-agi/nex-n2.5-mini:free is no longer available on OpenRouter: no provider serves this model anymore. See available models at https://openrouter.ai/models"
+    },
+    {
+      "cycleId": "20261203T1039-swing-trade",
+      "timestamp": "2026-12-03T10:39:52.565+02:00",
+      "mode": "trade",
+      "session": "market open",
+      "marketSummary": "91 quoted; 73/91 up over 5d; EGX30 51043 (5d 4.1%)",
+      "llmProvider": "gemini",
+      "llmModel": "gemini-flash-lite-latest",
+      "dataProvider": "yahoo",
+      "marketRead": "The EGX30 index maintains robust bullish momentum with a 4.1% 5-day gain. Real Estate and Consumer Discretionary continue to lead, providing a favorable environment for active swing trading while maintaining strict risk controls.",
+      "llmRaw": "{\n  \"marketRead\": \"The EGX30 index maintains robust bullish momentum with a 4.1% 5-day gain. Real Estate and Consumer Discretionary continue to lead, providing a favorable environment for active swing trading while maintaining strict risk controls.\",\n  \"actions\": [\n    {\n      \"ticker\": \"COMI\",\n      \"action\": \"hold\",\n      \"quantity\": 0,\n      \"rationale\": \"Position is stable with a small unrealized gain (+0.6%), holding to capture further upside as Financials consolidate.\"\n    },\n    {\n      \"ticker\": \"TMGH\",\n      \"action\": \"hold\",\n      \"quantity\": 0,\n      \"rationale\": \"Recently opened position down slightly (-1.7%), well within our stop-loss tolerance; holding as Real Estate sector momentum remains strong.\"\n    },\n    {\n      \"ticker\": \"MFPC\",\n      \"action\": \"buy\",\n      \"quantity\": 250,\n      \"rationale\": \"Strong breakout with a 5.9% daily gain and solid 10-day trend in Basic Materials, fitting our swing trading criteria for momentum continuation.\"\n    }\n  ]\n}",
+      "proposedActions": [
+        {
+          "ticker": "COMI",
+          "action": "hold",
+          "quantity": 0,
+          "rationale": "Position is stable with a small unrealized gain (+0.6%), holding to capture further upside as Financials consolidate."
+        },
+        {
+          "ticker": "TMGH",
+          "action": "hold",
+          "quantity": 0,
+          "rationale": "Recently opened position down slightly (-1.7%), well within our stop-loss tolerance; holding as Real Estate sector momentum remains strong."
+        },
+        {
+          "ticker": "MFPC",
+          "action": "buy",
+          "quantity": 250,
+          "rationale": "Strong breakout with a 5.9% daily gain and solid 10-day trend in Basic Materials, fitting our swing trading criteria for momentum continuation."
+        }
+      ],
+      "guardrailAdjustments": [
+        {
+          "ticker": "MFPC",
+          "action": "buy",
+          "proposedQty": 250,
+          "finalQty": 250,
+          "kind": "accepted",
+          "reason": "buy booked"
+        },
+        {
+          "ticker": "COMI",
+          "action": "hold",
+          "proposedQty": 0,
+          "finalQty": 0,
+          "kind": "accepted",
+          "reason": "hold — no trade"
+        },
+        {
+          "ticker": "TMGH",
+          "action": "hold",
+          "proposedQty": 0,
+          "finalQty": 0,
+          "kind": "accepted",
+          "reason": "hold — no trade"
+        }
+      ],
+      "executedActions": [
+        {
+          "ticker": "MFPC",
+          "action": "buy",
+          "qty": 250,
+          "price": 40.54999923706055,
+          "fees": 10.14
+        }
+      ],
+      "navBefore": 91407.23,
+      "navAfter": 91397.09,
+      "cash": 55829.59,
+      "error": "openrouter: openrouter: nex-agi/nex-n2.5-mini:free is no longer available on OpenRouter: no provider serves this model anymore. See available models at https://openrouter.ai/models"
     }
   ]
 }

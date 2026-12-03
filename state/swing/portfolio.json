@@ -1,5 +1,5 @@
 {
-  "cash": 65977.23,
+  "cash": 55829.59,
   "holdings": [
     {
       "ticker": "COMI",
@@ -12,10 +12,16 @@
       "qty": 150,
       "avgCost": 87.09,
       "openedAt": "2026-12-03T10:26:23.116+02:00"
+    },
+    {
+      "ticker": "MFPC",
+      "qty": 250,
+      "avgCost": 40.59,
+      "openedAt": "2026-12-03T10:39:52.565+02:00"
     }
   ],
-  "nav": 91617.23,
+  "nav": 91397.09,
   "inceptionDate": "2026-09-09T15:58:08.799+03:00",
   "inceptionBenchmarkIndexLevel": 56500.69921875,
-  "lastUpdated": "2026-12-03T10:26:23.116+02:00"
+  "lastUpdated": "2026-12-03T10:39:52.565+02:00"
 }

@@ -1013,6 +1013,19 @@
       "resultingCash": 65977.23,
       "resultingNav": 91617.23,
       "cycleId": "20261203T1026-swing-trade"
+    },
+    {
+      "timestamp": "2026-12-03T10:39:52.565+02:00",
+      "ticker": "MFPC",
+      "action": "buy",
+      "qty": 250,
+      "price": 40.54999923706055,
+      "fees": 10.14,
+      "grossValue": 10137.5,
+      "netCashDelta": -10147.64,
+      "resultingCash": 55829.59,
+      "resultingNav": 91397.09,
+      "cycleId": "20261203T1039-swing-trade"
     }
   ]
 }
