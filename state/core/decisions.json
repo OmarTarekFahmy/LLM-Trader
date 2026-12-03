@@ -7447,6 +7447,97 @@
       "navAfter": 94497.12,
       "cash": 43689.07,
       "error": "openrouter: openrouter: nex-agi/nex-n2.5-mini:free is no longer available on OpenRouter: no provider serves this model anymore. See available models at https://openrouter.ai/models"
+    },
+    {
+      "cycleId": "20261203T1226-core-trade",
+      "timestamp": "2026-12-03T12:26:35.503+02:00",
+      "mode": "trade",
+      "session": "market open",
+      "marketSummary": "30 quoted; 24/30 up over 5d; EGX30 51050 (5d 2.6%)",
+      "llmProvider": "gemini",
+      "llmModel": "gemini-flash-lite-latest",
+      "dataProvider": "yahoo",
+      "marketRead": "The EGX30 index continues to exhibit positive momentum, supported by broad-based gains in key sectors such as Real Estate, Technology, and Consumer Discretionary. Our current portfolio remains defensively positioned with a solid cash buffer, and since our positions have been held for more than the minimum holding period, we choose to maintain our steady, semi-long-term stance without unnecessary churn.",
+      "llmRaw": "{\n  \"marketRead\": \"The EGX30 index continues to exhibit positive momentum, supported by broad-based gains in key sectors such as Real Estate, Technology, and Consumer Discretionary. Our current portfolio remains defensively positioned with a solid cash buffer, and since our positions have been held for more than the minimum holding period, we choose to maintain our steady, semi-long-term stance without unnecessary churn.\",\n  \"actions\": [\n    {\n      \"ticker\": \"AMOC\",\n      \"action\": \"hold\",\n      \"quantity\": 0,\n      \"rationale\": \"Position is meeting the minimum holding period requirement and we await further confirmation of trend reversal in the energy sector before taking action.\"\n    },\n    {\n      \"ticker\": \"ABUK\",\n      \"action\": \"hold\",\n      \"quantity\": 0,\n      \"rationale\": \"Holding steady despite unrealized losses, adhering to our semi-long-term thesis without knee-jerk selling.\"\n    },\n    {\n      \"ticker\": \"MFPC\",\n      \"action\": \"hold\",\n      \"quantity\": 0,\n      \"rationale\": \"Showing strong 5-day recovery within basic materials; maintaining position to capture medium-term upside.\"\n    },\n    {\n      \"ticker\": \"ETEL\",\n      \"action\": \"hold\",\n      \"quantity\": 0,\n      \"rationale\": \"Position is near cost basis with stable performance; maintaining exposure in the communications sector.\"\n    },\n    {\n      \"ticker\": \"COMI\",\n      \"action\": \"hold\",\n      \"quantity\": 0,\n      \"rationale\": \"Core banking exposure remains solid within our diversified portfolio framework.\"\n    }\n  ]\n}",
+      "proposedActions": [
+        {
+          "ticker": "AMOC",
+          "action": "hold",
+          "quantity": 0,
+          "rationale": "Position is meeting the minimum holding period requirement and we await further confirmation of trend reversal in the energy sector before taking action."
+        },
+        {
+          "ticker": "ABUK",
+          "action": "hold",
+          "quantity": 0,
+          "rationale": "Holding steady despite unrealized losses, adhering to our semi-long-term thesis without knee-jerk selling."
+        },
+        {
+          "ticker": "MFPC",
+          "action": "hold",
+          "quantity": 0,
+          "rationale": "Showing strong 5-day recovery within basic materials; maintaining position to capture medium-term upside."
+        },
+        {
+          "ticker": "ETEL",
+          "action": "hold",
+          "quantity": 0,
+          "rationale": "Position is near cost basis with stable performance; maintaining exposure in the communications sector."
+        },
+        {
+          "ticker": "COMI",
+          "action": "hold",
+          "quantity": 0,
+          "rationale": "Core banking exposure remains solid within our diversified portfolio framework."
+        }
+      ],
+      "guardrailAdjustments": [
+        {
+          "ticker": "AMOC",
+          "action": "hold",
+          "proposedQty": 0,
+          "finalQty": 0,
+          "kind": "accepted",
+          "reason": "hold — no trade"
+        },
+        {
+          "ticker": "ABUK",
+          "action": "hold",
+          "proposedQty": 0,
+          "finalQty": 0,
+          "kind": "accepted",
+          "reason": "hold — no trade"
+        },
+        {
+          "ticker": "MFPC",
+          "action": "hold",
+          "proposedQty": 0,
+          "finalQty": 0,
+          "kind": "accepted",
+          "reason": "hold — no trade"
+        },
+        {
+          "ticker": "ETEL",
+          "action": "hold",
+          "proposedQty": 0,
+          "finalQty": 0,
+          "kind": "accepted",
+          "reason": "hold — no trade"
+        },
+        {
+          "ticker": "COMI",
+          "action": "hold",
+          "proposedQty": 0,
+          "finalQty": 0,
+          "kind": "accepted",
+          "reason": "hold — no trade"
+        }
+      ],
+      "executedActions": [],
+      "navBefore": 94497.12,
+      "navAfter": 94497.12,
+      "cash": 43689.07,
+      "error": "openrouter: openrouter: nex-agi/nex-n2.5-mini:free is no longer available on OpenRouter: no provider serves this model anymore. See available models at https://openrouter.ai/models"
     }
   ]
 }
