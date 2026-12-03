@@ -792,6 +792,19 @@
       "resultingCash": 89113.26,
       "resultingNav": 100073.26,
       "cycleId": "20261203T1009-sharia-trade"
+    },
+    {
+      "timestamp": "2026-12-03T10:26:23.116+02:00",
+      "ticker": "TMGH",
+      "action": "buy",
+      "qty": 172,
+      "price": 87,
+      "fees": 14.96,
+      "grossValue": 14964,
+      "netCashDelta": -14978.96,
+      "resultingCash": 74134.3,
+      "resultingNav": 100058.3,
+      "cycleId": "20261203T1026-sharia-trade"
     }
   ]
 }

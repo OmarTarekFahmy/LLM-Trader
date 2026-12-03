@@ -1000,6 +1000,19 @@
       "resultingCash": 79040.28,
       "resultingNav": 91630.28,
       "cycleId": "20261203T1009-swing-trade"
+    },
+    {
+      "timestamp": "2026-12-03T10:26:23.116+02:00",
+      "ticker": "TMGH",
+      "action": "buy",
+      "qty": 150,
+      "price": 87,
+      "fees": 13.05,
+      "grossValue": 13050,
+      "netCashDelta": -13063.05,
+      "resultingCash": 65977.23,
+      "resultingNav": 91617.23,
+      "cycleId": "20261203T1026-swing-trade"
     }
   ]
 }

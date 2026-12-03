@@ -7875,6 +7875,63 @@
       "navAfter": 91630.28,
       "cash": 79040.28,
       "error": "openrouter: openrouter: nex-agi/nex-n2.5-mini:free is no longer available on OpenRouter: no provider serves this model anymore. See available models at https://openrouter.ai/models"
+    },
+    {
+      "cycleId": "20261203T1026-swing-trade",
+      "timestamp": "2026-12-03T10:26:23.116+02:00",
+      "mode": "trade",
+      "session": "market open",
+      "marketSummary": "91 quoted; 70/91 up over 5d; EGX30 51177 (5d 4.0%)",
+      "llmProvider": "gemini",
+      "llmModel": "gemini-flash-lite-latest",
+      "dataProvider": "yahoo",
+      "marketRead": "The EGX30 continues its strong bullish momentum with a 4.0% gain over the last 5 days and 9.0% over 20 days. Real Estate, Consumer Discretionary, and Technology sectors are leading the upside performance, offering solid momentum setups for swing trading.",
+      "llmRaw": "{\n  \"marketRead\": \"The EGX30 continues its strong bullish momentum with a 4.0% gain over the last 5 days and 9.0% over 20 days. Real Estate, Consumer Discretionary, and Technology sectors are leading the upside performance, offering solid momentum setups for swing trading.\",\n  \"actions\": [\n    {\n      \"ticker\": \"COMI\",\n      \"action\": \"hold\",\n      \"quantity\": 0,\n      \"rationale\": \"Position is small and holding near cost (+0.6% unrealized P&L). Waiting for more upside follow-through or reaching our target before exiting.\"\n    },\n    {\n      \"ticker\": \"TMGH\",\n      \"action\": \"buy\",\n      \"quantity\": 150,\n      \"rationale\": \"Real Estate is leading sector momentum, and TMGH is testing its 20-day high with strong 3-day volume (+9.8%), presenting an ideal breakout swing trade setup.\"\n    }\n  ]\n}",
+      "proposedActions": [
+        {
+          "ticker": "COMI",
+          "action": "hold",
+          "quantity": 0,
+          "rationale": "Position is small and holding near cost (+0.6% unrealized P&L). Waiting for more upside follow-through or reaching our target before exiting."
+        },
+        {
+          "ticker": "TMGH",
+          "action": "buy",
+          "quantity": 150,
+          "rationale": "Real Estate is leading sector momentum, and TMGH is testing its 20-day high with strong 3-day volume (+9.8%), presenting an ideal breakout swing trade setup."
+        }
+      ],
+      "guardrailAdjustments": [
+        {
+          "ticker": "TMGH",
+          "action": "buy",
+          "proposedQty": 150,
+          "finalQty": 150,
+          "kind": "accepted",
+          "reason": "buy booked"
+        },
+        {
+          "ticker": "COMI",
+          "action": "hold",
+          "proposedQty": 0,
+          "finalQty": 0,
+          "kind": "accepted",
+          "reason": "hold — no trade"
+        }
+      ],
+      "executedActions": [
+        {
+          "ticker": "TMGH",
+          "action": "buy",
+          "qty": 150,
+          "price": 87,
+          "fees": 13.05
+        }
+      ],
+      "navBefore": 91630.28,
+      "navAfter": 91617.23,
+      "cash": 65977.23,
+      "error": "openrouter: openrouter: nex-agi/nex-n2.5-mini:free is no longer available on OpenRouter: no provider serves this model anymore. See available models at https://openrouter.ai/models"
     }
   ]
 }

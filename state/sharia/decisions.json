@@ -7406,6 +7406,63 @@
       "navAfter": 100073.26,
       "cash": 89113.26,
       "error": "openrouter: openrouter: nex-agi/nex-n2.5-mini:free is no longer available on OpenRouter: no provider serves this model anymore. See available models at https://openrouter.ai/models"
+    },
+    {
+      "cycleId": "20261203T1026-sharia-trade",
+      "timestamp": "2026-12-03T10:26:23.116+02:00",
+      "mode": "trade",
+      "session": "market open",
+      "marketSummary": "25 quoted; 15/25 up over 5d; EGX30 51177 (5d 2.2%)",
+      "llmProvider": "gemini",
+      "llmModel": "gemini-flash-lite-latest",
+      "dataProvider": "yahoo",
+      "marketRead": "The EGX30 index maintains a constructive posture with a 2.2% gain over 5 sessions and 7.5% over 20 days, led by strong performance in Real Estate, Consumer Staples, and Discretionary names. We are holding our current winning position in ETRS which has crossed our target threshold with a +3.2% unrealized gain, and we are deploying fresh capital into TMGH to capture ongoing momentum in the Real Estate sector.",
+      "llmRaw": "{\n  \"marketRead\": \"The EGX30 index maintains a constructive posture with a 2.2% gain over 5 sessions and 7.5% over 20 days, led by strong performance in Real Estate, Consumer Staples, and Discretionary names. We are holding our current winning position in ETRS which has crossed our target threshold with a +3.2% unrealized gain, and we are deploying fresh capital into TMGH to capture ongoing momentum in the Real Estate sector.\",\n  \"actions\": [\n    {\n      \"ticker\": \"ETRS\",\n      \"action\": \"hold\",\n      \"quantity\": 0,\n      \"rationale\": \"Position is up +3.2% and nearing our soft profit target. Holding for a potential final push before taking profits.\"\n    },\n    {\n      \"ticker\": \"TMGH\",\n      \"action\": \"buy\",\n      \"quantity\": 1000,\n      \"rationale\": \"Showing strong momentum with a 3-day return of +9.8% and touching 20-day highs within a leading Real Estate sector.\"\n    }\n  ]\n}",
+      "proposedActions": [
+        {
+          "ticker": "ETRS",
+          "action": "hold",
+          "quantity": 0,
+          "rationale": "Position is up +3.2% and nearing our soft profit target. Holding for a potential final push before taking profits."
+        },
+        {
+          "ticker": "TMGH",
+          "action": "buy",
+          "quantity": 1000,
+          "rationale": "Showing strong momentum with a 3-day return of +9.8% and touching 20-day highs within a leading Real Estate sector."
+        }
+      ],
+      "guardrailAdjustments": [
+        {
+          "ticker": "TMGH",
+          "action": "buy",
+          "proposedQty": 1000,
+          "finalQty": 172,
+          "kind": "clamped",
+          "reason": "clamped 1000 -> 172 to respect maxPositionPct 15%"
+        },
+        {
+          "ticker": "ETRS",
+          "action": "hold",
+          "proposedQty": 0,
+          "finalQty": 0,
+          "kind": "accepted",
+          "reason": "hold — no trade"
+        }
+      ],
+      "executedActions": [
+        {
+          "ticker": "TMGH",
+          "action": "buy",
+          "qty": 172,
+          "price": 87,
+          "fees": 14.96
+        }
+      ],
+      "navBefore": 100073.26,
+      "navAfter": 100058.3,
+      "cash": 74134.3,
+      "error": "openrouter: openrouter: nex-agi/nex-n2.5-mini:free is no longer available on OpenRouter: no provider serves this model anymore. See available models at https://openrouter.ai/models"
     }
   ]
 }

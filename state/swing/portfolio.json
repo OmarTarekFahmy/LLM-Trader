@@ -1,15 +1,21 @@
 {
-  "cash": 79040.28,
+  "cash": 65977.23,
   "holdings": [
     {
       "ticker": "COMI",
       "qty": 100,
       "avgCost": 125.13,
       "openedAt": "2026-10-18T13:22:26.848+03:00"
+    },
+    {
+      "ticker": "TMGH",
+      "qty": 150,
+      "avgCost": 87.09,
+      "openedAt": "2026-12-03T10:26:23.116+02:00"
     }
   ],
-  "nav": 91630.28,
+  "nav": 91617.23,
   "inceptionDate": "2026-09-09T15:58:08.799+03:00",
   "inceptionBenchmarkIndexLevel": 56500.69921875,
-  "lastUpdated": "2026-12-03T10:09:53.583+02:00"
+  "lastUpdated": "2026-12-03T10:26:23.116+02:00"
 }
