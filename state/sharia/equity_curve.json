@@ -1847,6 +1847,14 @@
       "cash": 74134.3,
       "benchmarkNav": 90568.97,
       "indexLevel": 51172.1015625
+    },
+    {
+      "timestamp": "2026-12-03T13:03:33.854+02:00",
+      "cycleId": "20261203T1303-sharia-trade",
+      "nav": 99717.5,
+      "cash": 74134.3,
+      "benchmarkNav": 90437.11,
+      "indexLevel": 51097.6015625
     }
   ]
 }
