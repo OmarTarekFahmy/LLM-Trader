@@ -1,8 +1,8 @@
 {
-  "asOf": "2026-12-03T09:04:27.009Z",
+  "asOf": "2026-12-03T09:16:10.172Z",
   "provider": "yahoo",
   "index": {
-    "level": 50990,
+    "level": 51035,
     "synthetic": false
   },
   "indexChange5dPct": 4.140368466218569,

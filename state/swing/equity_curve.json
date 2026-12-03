@@ -1783,6 +1783,14 @@
       "cash": 55829.59,
       "benchmarkNav": 90246.67,
       "indexLevel": 50990
+    },
+    {
+      "timestamp": "2026-12-03T11:15:38.238+02:00",
+      "cycleId": "20261203T1115-swing-trade",
+      "nav": 91397.09,
+      "cash": 55829.59,
+      "benchmarkNav": 90326.32,
+      "indexLevel": 51035
     }
   ]
 }
