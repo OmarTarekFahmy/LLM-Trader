@@ -7659,6 +7659,55 @@
       "navAfter": 99717.5,
       "cash": 74134.3,
       "error": "openrouter: openrouter: nex-agi/nex-n2.5-mini:free is no longer available on OpenRouter: no provider serves this model anymore. See available models at https://openrouter.ai/models"
+    },
+    {
+      "cycleId": "20261203T1127-sharia-trade",
+      "timestamp": "2026-12-03T11:27:20.976+02:00",
+      "mode": "trade",
+      "session": "market open",
+      "marketSummary": "25 quoted; 17/25 up over 5d; EGX30 50988 (5d 2.0%)",
+      "llmProvider": "gemini",
+      "llmModel": "gemini-flash-lite-latest",
+      "dataProvider": "yahoo",
+      "marketRead": "The EGX30 index remains stable with a 2.0% 5-day and 4.9% 20-day gain. Real Estate and Consumer sectors continue to lead, providing a supportive backdrop for selective swing trades. We maintain our ETRS position while keeping TMGH as we monitor short-term momentum.",
+      "llmRaw": "{\n  \"marketRead\": \"The EGX30 index remains stable with a 2.0% 5-day and 4.9% 20-day gain. Real Estate and Consumer sectors continue to lead, providing a supportive backdrop for selective swing trades. We maintain our ETRS position while keeping TMGH as we monitor short-term momentum.\",\n  \"actions\": [\n    {\n      \"ticker\": \"ETRS\",\n      \"action\": \"hold\",\n      \"quantity\": 0,\n      \"rationale\": \"Position is up 2.3%, approaching our soft profit target of +2.5%. Holding for further upside or profit-taking.\"\n    },\n    {\n      \"ticker\": \"TMGH\",\n      \"action\": \"hold\",\n      \"quantity\": 0,\n      \"rationale\": \"Recently opened position currently down 1.7%, well within acceptable swing trading tolerance before considering a stop out near -3.5%.\"\n    }\n  ]\n}",
+      "proposedActions": [
+        {
+          "ticker": "ETRS",
+          "action": "hold",
+          "quantity": 0,
+          "rationale": "Position is up 2.3%, approaching our soft profit target of +2.5%. Holding for further upside or profit-taking."
+        },
+        {
+          "ticker": "TMGH",
+          "action": "hold",
+          "quantity": 0,
+          "rationale": "Recently opened position currently down 1.7%, well within acceptable swing trading tolerance before considering a stop out near -3.5%."
+        }
+      ],
+      "guardrailAdjustments": [
+        {
+          "ticker": "ETRS",
+          "action": "hold",
+          "proposedQty": 0,
+          "finalQty": 0,
+          "kind": "accepted",
+          "reason": "hold — no trade"
+        },
+        {
+          "ticker": "TMGH",
+          "action": "hold",
+          "proposedQty": 0,
+          "finalQty": 0,
+          "kind": "accepted",
+          "reason": "hold — no trade"
+        }
+      ],
+      "executedActions": [],
+      "navBefore": 99717.5,
+      "navAfter": 99717.5,
+      "cash": 74134.3,
+      "error": "openrouter: openrouter: nex-agi/nex-n2.5-mini:free is no longer available on OpenRouter: no provider serves this model anymore. See available models at https://openrouter.ai/models"
     }
   ]
 }
