@@ -8050,6 +8050,25 @@
       "navAfter": 91328.67,
       "cash": 43689.07,
       "error": null
+    },
+    {
+      "cycleId": "20261217T1457-core-eod",
+      "timestamp": "2026-12-17T14:57:38.770+02:00",
+      "mode": "eod",
+      "session": "end-of-day wrap-up",
+      "marketSummary": "30 quoted; 1/30 up over 5d; EGX30 50029 (5d -5.1%)",
+      "llmProvider": null,
+      "llmModel": null,
+      "dataProvider": "yahoo",
+      "marketRead": "End of day. NAV 91329 EGP (-8.67% since inception), cash 43689, 5 holding(s). No trade decision in the EOD cycle.",
+      "llmRaw": null,
+      "proposedActions": [],
+      "guardrailAdjustments": [],
+      "executedActions": [],
+      "navBefore": 91328.67,
+      "navAfter": 91328.67,
+      "cash": 43689.07,
+      "error": null
     }
   ]
 }
