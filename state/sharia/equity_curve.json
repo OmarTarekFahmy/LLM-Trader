@@ -1911,6 +1911,14 @@
       "cash": 85420.47,
       "benchmarkNav": 88546.51,
       "indexLevel": 50029.3984375
+    },
+    {
+      "timestamp": "2026-12-17T15:18:46.090+02:00",
+      "cycleId": "20261217T1518-sharia-eod",
+      "nav": 99170.47,
+      "cash": 85420.47,
+      "benchmarkNav": 88546.51,
+      "indexLevel": 50029.3984375
     }
   ]
 }
