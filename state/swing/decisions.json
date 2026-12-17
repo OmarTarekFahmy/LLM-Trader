@@ -8925,6 +8925,25 @@
       "navAfter": 89023.34,
       "cash": 64570.84,
       "error": null
+    },
+    {
+      "cycleId": "20261217T1508-swing-eod",
+      "timestamp": "2026-12-17T15:08:12.433+02:00",
+      "mode": "eod",
+      "session": "end-of-day wrap-up",
+      "marketSummary": "91 quoted; 6/91 up over 5d; EGX30 50029 (5d -5.4%)",
+      "llmProvider": null,
+      "llmModel": null,
+      "dataProvider": "yahoo",
+      "marketRead": "End of day. NAV 89023 EGP (-10.98% since inception), cash 64571, 2 holding(s). No trade decision in the EOD cycle.",
+      "llmRaw": null,
+      "proposedActions": [],
+      "guardrailAdjustments": [],
+      "executedActions": [],
+      "navBefore": 89023.34,
+      "navAfter": 89023.34,
+      "cash": 64570.84,
+      "error": null
     }
   ]
 }
