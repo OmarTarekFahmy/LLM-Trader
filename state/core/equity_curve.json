@@ -1895,6 +1895,14 @@
       "cash": 43689.07,
       "benchmarkNav": 90502.42,
       "indexLevel": 51134.5
+    },
+    {
+      "timestamp": "2026-12-17T14:11:35.382+02:00",
+      "cycleId": "20261217T1411-core-trade",
+      "nav": 91328.67,
+      "cash": 43689.07,
+      "benchmarkNav": 87362.1,
+      "indexLevel": 49360.19921875
     }
   ]
 }

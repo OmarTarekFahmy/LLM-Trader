@@ -8149,6 +8149,91 @@
       "navAfter": 99717.5,
       "cash": 74134.3,
       "error": "openrouter: openrouter: nex-agi/nex-n2.5-mini:free is no longer available on OpenRouter: no provider serves this model anymore. See available models at https://openrouter.ai/models"
+    },
+    {
+      "cycleId": "20261217T1411-sharia-trade",
+      "timestamp": "2026-12-17T14:11:35.382+02:00",
+      "mode": "trade",
+      "session": "market open",
+      "marketSummary": "25 quoted; 2/25 up over 5d; EGX30 49360 (5d -5.2%)",
+      "llmProvider": "gemini",
+      "llmModel": "gemini-flash-latest",
+      "dataProvider": "yahoo",
+      "marketRead": "The EGX30 index is experiencing a notable multi-week pullback, sliding 5.2% over the last 5 sessions and 6.5% over 20 sessions amid broad-based selling across most cyclical and basic materials names. Defensive posturing and capital preservation are critical as several bellwethers reach 20-day lows. Telecom Egypt (ETEL) is displaying marked relative strength against the wider market drift, presenting an attractive counter-trend swing setup while we clean up overextended positions.",
+      "llmRaw": "{\n  \"marketRead\": \"The EGX30 index is experiencing a notable multi-week pullback, sliding 5.2% over the last 5 sessions and 6.5% over 20 sessions amid broad-based selling across most cyclical and basic materials names. Defensive posturing and capital preservation are critical as several bellwethers reach 20-day lows. Telecom Egypt (ETEL) is displaying marked relative strength against the wider market drift, presenting an attractive counter-trend swing setup while we clean up overextended positions.\",\n  \"actions\": [\n    {\n      \"ticker\": \"TMGH\",\n      \"action\": \"sell\",\n      \"quantity\": 172,\n      \"rationale\": \"Stop loss triggered. Unrealized loss of -6.7% exceeds our -3.5% risk tolerance guidance, and the stock remains under sustained selling pressure (down 5.6% over 3 days).\"\n    },\n    {\n      \"ticker\": \"ETRS\",\n      \"action\": \"sell\",\n      \"quantity\": 1000,\n      \"rationale\": \"Take profit executed. Unrealized gain of +4.5% exceeds our target swing objective (+2.0% to +3.0%), and the position has surpassed standard holding horizons (held 44 trading days).\"\n    },\n    {\n      \"ticker\": \"ETEL\",\n      \"action\": \"buy\",\n      \"quantity\": 100,\n      \"rationale\": \"Demonstrating clear relative strength and resilient momentum (+3.7% 3-day gain) against a falling broader market, with prices pushing close to recent 20-day highs.\"\n    }\n  ]\n}",
+      "proposedActions": [
+        {
+          "ticker": "TMGH",
+          "action": "sell",
+          "quantity": 172,
+          "rationale": "Stop loss triggered. Unrealized loss of -6.7% exceeds our -3.5% risk tolerance guidance, and the stock remains under sustained selling pressure (down 5.6% over 3 days)."
+        },
+        {
+          "ticker": "ETRS",
+          "action": "sell",
+          "quantity": 1000,
+          "rationale": "Take profit executed. Unrealized gain of +4.5% exceeds our target swing objective (+2.0% to +3.0%), and the position has surpassed standard holding horizons (held 44 trading days)."
+        },
+        {
+          "ticker": "ETEL",
+          "action": "buy",
+          "quantity": 100,
+          "rationale": "Demonstrating clear relative strength and resilient momentum (+3.7% 3-day gain) against a falling broader market, with prices pushing close to recent 20-day highs."
+        }
+      ],
+      "guardrailAdjustments": [
+        {
+          "ticker": "TMGH",
+          "action": "sell",
+          "proposedQty": 172,
+          "finalQty": 172,
+          "kind": "accepted",
+          "reason": "sell booked"
+        },
+        {
+          "ticker": "ETRS",
+          "action": "sell",
+          "proposedQty": 1000,
+          "finalQty": 1000,
+          "kind": "accepted",
+          "reason": "sell booked"
+        },
+        {
+          "ticker": "ETEL",
+          "action": "buy",
+          "proposedQty": 100,
+          "finalQty": 100,
+          "kind": "accepted",
+          "reason": "buy booked"
+        }
+      ],
+      "executedActions": [
+        {
+          "ticker": "TMGH",
+          "action": "sell",
+          "qty": 172,
+          "price": 81.25,
+          "fees": 13.98
+        },
+        {
+          "ticker": "ETRS",
+          "action": "sell",
+          "qty": 1000,
+          "price": 11.100000381469727,
+          "fees": 11.1
+        },
+        {
+          "ticker": "ETEL",
+          "action": "buy",
+          "qty": 100,
+          "price": 137.5,
+          "fees": 13.75
+        }
+      ],
+      "navBefore": 99209.3,
+      "navAfter": 99170.47,
+      "cash": 85420.47,
+      "error": "openrouter: openrouter: nex-agi/nex-n2.5-mini:free is no longer available on OpenRouter: no provider serves this model anymore. See available models at https://openrouter.ai/models"
     }
   ]
 }

@@ -805,6 +805,45 @@
       "resultingCash": 74134.3,
       "resultingNav": 100058.3,
       "cycleId": "20261203T1026-sharia-trade"
+    },
+    {
+      "timestamp": "2026-12-17T14:11:35.382+02:00",
+      "ticker": "TMGH",
+      "action": "sell",
+      "qty": 172,
+      "price": 81.25,
+      "fees": 13.98,
+      "grossValue": 13975,
+      "netCashDelta": 13961.02,
+      "resultingCash": 88095.32,
+      "resultingNav": 99195.32,
+      "cycleId": "20261217T1411-sharia-trade"
+    },
+    {
+      "timestamp": "2026-12-17T14:11:35.382+02:00",
+      "ticker": "ETRS",
+      "action": "sell",
+      "qty": 1000,
+      "price": 11.100000381469727,
+      "fees": 11.1,
+      "grossValue": 11100,
+      "netCashDelta": 11088.9,
+      "resultingCash": 99184.22,
+      "resultingNav": 99184.22,
+      "cycleId": "20261217T1411-sharia-trade"
+    },
+    {
+      "timestamp": "2026-12-17T14:11:35.382+02:00",
+      "ticker": "ETEL",
+      "action": "buy",
+      "qty": 100,
+      "price": 137.5,
+      "fees": 13.75,
+      "grossValue": 13750,
+      "netCashDelta": -13763.75,
+      "resultingCash": 85420.47,
+      "resultingNav": 99170.47,
+      "cycleId": "20261217T1411-sharia-trade"
     }
   ]
 }

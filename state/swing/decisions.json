@@ -8778,6 +8778,77 @@
       "navAfter": 91397.09,
       "cash": 55829.59,
       "error": "openrouter: openrouter: nex-agi/nex-n2.5-mini:free is no longer available on OpenRouter: no provider serves this model anymore. See available models at https://openrouter.ai/models"
+    },
+    {
+      "cycleId": "20261217T1411-swing-trade",
+      "timestamp": "2026-12-17T14:11:35.382+02:00",
+      "mode": "trade",
+      "session": "market open",
+      "marketSummary": "91 quoted; 6/91 up over 5d; EGX30 49360 (5d -5.4%)",
+      "llmProvider": "gemini",
+      "llmModel": "gemini-flash-lite-latest",
+      "dataProvider": "yahoo",
+      "marketRead": "The EGX30 index is undergoing a sharp correction, down 5.4% over the last 5 days and 7.9% over 20 days, reflecting broad weakness across most major sectors. Amidst this downward pressure, our current holdings (COMI, TMGH, MFPC) are showing unrealized losses, with MFPC hitting our stop-loss threshold at -13.8%. We are cutting our losses on MFPC, holding COMI and TMGH as we monitor their technical levels, and standing pat on new entries given the weak macroeconomic momentum.",
+      "llmRaw": "{\n  \"marketRead\": \"The EGX30 index is undergoing a sharp correction, down 5.4% over the last 5 days and 7.9% over 20 days, reflecting broad weakness across most major sectors. Amidst this downward pressure, our current holdings (COMI, TMGH, MFPC) are showing unrealized losses, with MFPC hitting our stop-loss threshold at -13.8%. We are cutting our losses on MFPC, holding COMI and TMGH as we monitor their technical levels, and standing pat on new entries given the weak macroeconomic momentum.\",\n  \"actions\": [\n    {\n      \"ticker\": \"COMI\",\n      \"action\": \"hold\",\n      \"quantity\": 0,\n      \"rationale\": \"Position is down a modest 2.0% after being held for 44 trading days. Price action is stabilizing near the 20-day low, so we maintain our hold to let it recover.\"\n    },\n    {\n      \"ticker\": \"TMGH\",\n      \"action\": \"hold\",\n      \"quantity\": 0,\n      \"rationale\": \"Position is down 6.7% over 10 trading days. Approaching our stop-loss tolerance, but we will hold for one more cycle to see if real estate sector support emerges.\"\n    },\n    {\n      \"ticker\": \"MFPC\",\n      \"action\": \"sell\",\n      \"quantity\": 250,\n      \"rationale\": \"Position has breached our stop-loss threshold with an unrealized loss of 13.8% over 10 trading days. Cutting losses fast as per our swing trading discipline.\"\n    }\n  ]\n}",
+      "proposedActions": [
+        {
+          "ticker": "COMI",
+          "action": "hold",
+          "quantity": 0,
+          "rationale": "Position is down a modest 2.0% after being held for 44 trading days. Price action is stabilizing near the 20-day low, so we maintain our hold to let it recover."
+        },
+        {
+          "ticker": "TMGH",
+          "action": "hold",
+          "quantity": 0,
+          "rationale": "Position is down 6.7% over 10 trading days. Approaching our stop-loss tolerance, but we will hold for one more cycle to see if real estate sector support emerges."
+        },
+        {
+          "ticker": "MFPC",
+          "action": "sell",
+          "quantity": 250,
+          "rationale": "Position has breached our stop-loss threshold with an unrealized loss of 13.8% over 10 trading days. Cutting losses fast as per our swing trading discipline."
+        }
+      ],
+      "guardrailAdjustments": [
+        {
+          "ticker": "MFPC",
+          "action": "sell",
+          "proposedQty": 250,
+          "finalQty": 250,
+          "kind": "accepted",
+          "reason": "sell booked"
+        },
+        {
+          "ticker": "COMI",
+          "action": "hold",
+          "proposedQty": 0,
+          "finalQty": 0,
+          "kind": "accepted",
+          "reason": "hold — no trade"
+        },
+        {
+          "ticker": "TMGH",
+          "action": "hold",
+          "proposedQty": 0,
+          "finalQty": 0,
+          "kind": "accepted",
+          "reason": "hold — no trade"
+        }
+      ],
+      "executedActions": [
+        {
+          "ticker": "MFPC",
+          "action": "sell",
+          "qty": 250,
+          "price": 35,
+          "fees": 8.75
+        }
+      ],
+      "navBefore": 89032.09,
+      "navAfter": 89023.34,
+      "cash": 64570.84,
+      "error": "openrouter: openrouter: nex-agi/nex-n2.5-mini:free is no longer available on OpenRouter: no provider serves this model anymore. See available models at https://openrouter.ai/models"
     }
   ]
 }

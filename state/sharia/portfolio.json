@@ -1,21 +1,15 @@
 {
-  "cash": 74134.3,
+  "cash": 85420.47,
   "holdings": [
     {
-      "ticker": "ETRS",
-      "qty": 1000,
-      "avgCost": 10.62,
-      "openedAt": "2026-10-18T13:35:32.430+03:00"
-    },
-    {
-      "ticker": "TMGH",
-      "qty": 172,
-      "avgCost": 87.09,
-      "openedAt": "2026-12-03T10:26:23.116+02:00"
+      "ticker": "ETEL",
+      "qty": 100,
+      "avgCost": 137.64,
+      "openedAt": "2026-12-17T14:11:35.382+02:00"
     }
   ],
-  "nav": 99717.5,
+  "nav": 99170.47,
   "inceptionDate": "2026-09-09T17:11:57.910+03:00",
   "inceptionBenchmarkIndexLevel": 56500.69921875,
-  "lastUpdated": "2026-12-03T13:15:24.398+02:00"
+  "lastUpdated": "2026-12-17T14:11:35.382+02:00"
 }
