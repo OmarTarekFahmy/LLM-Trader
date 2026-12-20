@@ -1,5 +1,5 @@
 {
-  "cash": 72844.33,
+  "cash": 58164.66,
   "holdings": [
     {
       "ticker": "ADIB",
@@ -12,10 +12,16 @@
       "qty": 600,
       "avgCost": 21.62,
       "openedAt": "2026-12-20T13:41:35.771+02:00"
+    },
+    {
+      "ticker": "TMGH",
+      "qty": 175,
+      "avgCost": 83.88,
+      "openedAt": "2026-12-20T13:54:16.117+02:00"
     }
   ],
-  "nav": 99679.33,
+  "nav": 99664.66,
   "inceptionDate": "2026-09-09T17:11:57.910+03:00",
   "inceptionBenchmarkIndexLevel": 56500.69921875,
-  "lastUpdated": "2026-12-20T13:41:35.771+02:00"
+  "lastUpdated": "2026-12-20T13:54:16.117+02:00"
 }

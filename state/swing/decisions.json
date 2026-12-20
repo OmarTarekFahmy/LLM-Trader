@@ -9130,6 +9130,69 @@
       "navAfter": 89749.87,
       "cash": 51702.87,
       "error": "openrouter: openrouter: nex-agi/nex-n2.5-mini:free is no longer available on OpenRouter: no provider serves this model anymore. See available models at https://openrouter.ai/models"
+    },
+    {
+      "cycleId": "20261220T1354-swing-trade",
+      "timestamp": "2026-12-20T13:54:16.117+02:00",
+      "mode": "trade",
+      "session": "market open",
+      "marketSummary": "91 quoted; 8/91 up over 5d; EGX30 50284 (5d -5.7%)",
+      "llmProvider": "gemini",
+      "llmModel": "gemini-flash-lite-latest",
+      "dataProvider": "yahoo",
+      "marketRead": "The broader Egyptian market continues to exhibit broad weakness, with the EGX30 down significantly on medium-term horizons. However, select names display notable relative strength and short-term momentum, providing targeted swing opportunities. We continue to tightly manage our holdings and respect risk parameters.",
+      "llmRaw": "{\n  \"marketRead\": \"The broader Egyptian market continues to exhibit broad weakness, with the EGX30 down significantly on medium-term horizons. However, select names display notable relative strength and short-term momentum, providing targeted swing opportunities. We continue to tightly manage our holdings and respect risk parameters.\",\n  \"actions\": [\n    {\n      \"ticker\": \"COMI\",\n      \"action\": \"hold\",\n      \"quantity\": 0,\n      \"rationale\": \"Position is small with a minor unrealized profit of +1.1% held over 45 trading days; maintaining current exposure as price action remains stable.\"\n    },\n    {\n      \"ticker\": \"ETEL\",\n      \"action\": \"hold\",\n      \"quantity\": 0,\n      \"rationale\": \"Recently opened position showing strong momentum and trading near recent 20-day highs. Holding to capture further upside as per swing philosophy.\"\n    },\n    {\n      \"ticker\": \"FWRY\",\n      \"action\": \"hold\",\n      \"quantity\": 0,\n      \"rationale\": \"Recently opened position showing resilience and upward momentum in the technology sector. Retaining position for potential further gains.\"\n    }\n  ]\n}",
+      "proposedActions": [
+        {
+          "ticker": "COMI",
+          "action": "hold",
+          "quantity": 0,
+          "rationale": "Position is small with a minor unrealized profit of +1.1% held over 45 trading days; maintaining current exposure as price action remains stable."
+        },
+        {
+          "ticker": "ETEL",
+          "action": "hold",
+          "quantity": 0,
+          "rationale": "Recently opened position showing strong momentum and trading near recent 20-day highs. Holding to capture further upside as per swing philosophy."
+        },
+        {
+          "ticker": "FWRY",
+          "action": "hold",
+          "quantity": 0,
+          "rationale": "Recently opened position showing resilience and upward momentum in the technology sector. Retaining position for potential further gains."
+        }
+      ],
+      "guardrailAdjustments": [
+        {
+          "ticker": "COMI",
+          "action": "hold",
+          "proposedQty": 0,
+          "finalQty": 0,
+          "kind": "accepted",
+          "reason": "hold — no trade"
+        },
+        {
+          "ticker": "ETEL",
+          "action": "hold",
+          "proposedQty": 0,
+          "finalQty": 0,
+          "kind": "accepted",
+          "reason": "hold — no trade"
+        },
+        {
+          "ticker": "FWRY",
+          "action": "hold",
+          "proposedQty": 0,
+          "finalQty": 0,
+          "kind": "accepted",
+          "reason": "hold — no trade"
+        }
+      ],
+      "executedActions": [],
+      "navBefore": 89749.87,
+      "navAfter": 89749.87,
+      "cash": 51702.87,
+      "error": "openrouter: openrouter: nex-agi/nex-n2.5-mini:free is no longer available on OpenRouter: no provider serves this model anymore. See available models at https://openrouter.ai/models"
     }
   ]
 }
