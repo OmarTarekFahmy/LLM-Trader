@@ -8982,6 +8982,55 @@
       "navAfter": 89023.34,
       "cash": 64570.84,
       "error": null
+    },
+    {
+      "cycleId": "20261220T1327-swing-trade",
+      "timestamp": "2026-12-20T13:27:29.578+02:00",
+      "mode": "trade",
+      "session": "market open",
+      "marketSummary": "91 quoted; 8/91 up over 5d; EGX30 50277 (5d -5.7%)",
+      "llmProvider": "gemini",
+      "llmModel": "gemini-flash-lite-latest",
+      "dataProvider": "yahoo",
+      "marketRead": "The broader EGX remains under pressure with the EGX30 down significantly over recent sessions, though a few individual names are showing notable resilience and intraday strength. We continue to hold COMI in a mild positive unrealized state while managing TMGH near our soft stop zone after 11 trading days. We will hold our current positions and stand pat on new entries until clearer market stabilization appears.",
+      "llmRaw": "{\n  \"marketRead\": \"The broader EGX remains under pressure with the EGX30 down significantly over recent sessions, though a few individual names are showing notable resilience and intraday strength. We continue to hold COMI in a mild positive unrealized state while managing TMGH near our soft stop zone after 11 trading days. We will hold our current positions and stand pat on new entries until clearer market stabilization appears.\",\n  \"actions\": [\n    {\n      \"ticker\": \"COMI\",\n      \"action\": \"hold\",\n      \"quantity\": 0,\n      \"rationale\": \"Position is holding up with +1.1% unrealized return in a weak broader market; maintaining exposure to capture further upside toward the +2.5% target.\"\n    },\n    {\n      \"ticker\": \"TMGH\",\n      \"action\": \"hold\",\n      \"quantity\": 0,\n      \"rationale\": \"Unrealized loss is at -3.8%, nearing our -3.5% soft stop guidance, but stabilizing near recent lows; monitoring closely for an exit if weakness persists.\"\n    }\n  ]\n}",
+      "proposedActions": [
+        {
+          "ticker": "COMI",
+          "action": "hold",
+          "quantity": 0,
+          "rationale": "Position is holding up with +1.1% unrealized return in a weak broader market; maintaining exposure to capture further upside toward the +2.5% target."
+        },
+        {
+          "ticker": "TMGH",
+          "action": "hold",
+          "quantity": 0,
+          "rationale": "Unrealized loss is at -3.8%, nearing our -3.5% soft stop guidance, but stabilizing near recent lows; monitoring closely for an exit if weakness persists."
+        }
+      ],
+      "guardrailAdjustments": [
+        {
+          "ticker": "COMI",
+          "action": "hold",
+          "proposedQty": 0,
+          "finalQty": 0,
+          "kind": "accepted",
+          "reason": "hold — no trade"
+        },
+        {
+          "ticker": "TMGH",
+          "action": "hold",
+          "proposedQty": 0,
+          "finalQty": 0,
+          "kind": "accepted",
+          "reason": "hold — no trade"
+        }
+      ],
+      "executedActions": [],
+      "navBefore": 89787.84,
+      "navAfter": 89787.84,
+      "cash": 64570.84,
+      "error": "openrouter: openrouter: nex-agi/nex-n2.5-mini:free is no longer available on OpenRouter: no provider serves this model anymore. See available models at https://openrouter.ai/models"
     }
   ]
 }
