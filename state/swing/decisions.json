@@ -9031,6 +9031,105 @@
       "navAfter": 89787.84,
       "cash": 64570.84,
       "error": "openrouter: openrouter: nex-agi/nex-n2.5-mini:free is no longer available on OpenRouter: no provider serves this model anymore. See available models at https://openrouter.ai/models"
+    },
+    {
+      "cycleId": "20261220T1341-swing-trade",
+      "timestamp": "2026-12-20T13:41:35.771+02:00",
+      "mode": "trade",
+      "session": "market open",
+      "marketSummary": "91 quoted; 8/91 up over 5d; EGX30 50267 (5d -5.7%)",
+      "llmProvider": "gemini",
+      "llmModel": "gemini-flash-latest",
+      "dataProvider": "yahoo",
+      "marketRead": "The EGX30 remains weak and down roughly 5.7% over 5 days, but significant dispersion exists with select liquid names showing clear relative strength. We strictly respect risk parameters by cutting lagging positions while rotating into high-momentum names outperforming the broader benchmark.",
+      "llmRaw": "{\n  \"marketRead\": \"The EGX30 remains weak and down roughly 5.7% over 5 days, but significant dispersion exists with select liquid names showing clear relative strength. We strictly respect risk parameters by cutting lagging positions while rotating into high-momentum names outperforming the broader benchmark.\",\n  \"actions\": [\n    {\n      \"ticker\": \"TMGH\",\n      \"action\": \"sell\",\n      \"quantity\": 150,\n      \"rationale\": \"Position has breached our soft stop-loss threshold at -3.8% unrealized P&L; exiting to preserve capital.\"\n    },\n    {\n      \"ticker\": \"COMI\",\n      \"action\": \"hold\",\n      \"quantity\": 0,\n      \"rationale\": \"Trading near 20-day highs and demonstrating resilience with a +3.1% daily bounce; holding for target upside.\"\n    },\n    {\n      \"ticker\": \"ETEL\",\n      \"action\": \"buy\",\n      \"quantity\": 90,\n      \"rationale\": \"Exhibiting exceptional relative strength against a falling market, up +9.4% over 10 days and touching fresh 20-day highs.\"\n    },\n    {\n      \"ticker\": \"FWRY\",\n      \"action\": \"buy\",\n      \"quantity\": 700,\n      \"rationale\": \"Strong reversal candle with a +4.9% gain on the day off support, displaying renewed buying interest and momentum.\"\n    }\n  ]\n}",
+      "proposedActions": [
+        {
+          "ticker": "TMGH",
+          "action": "sell",
+          "quantity": 150,
+          "rationale": "Position has breached our soft stop-loss threshold at -3.8% unrealized P&L; exiting to preserve capital."
+        },
+        {
+          "ticker": "COMI",
+          "action": "hold",
+          "quantity": 0,
+          "rationale": "Trading near 20-day highs and demonstrating resilience with a +3.1% daily bounce; holding for target upside."
+        },
+        {
+          "ticker": "ETEL",
+          "action": "buy",
+          "quantity": 90,
+          "rationale": "Exhibiting exceptional relative strength against a falling market, up +9.4% over 10 days and touching fresh 20-day highs."
+        },
+        {
+          "ticker": "FWRY",
+          "action": "buy",
+          "quantity": 700,
+          "rationale": "Strong reversal candle with a +4.9% gain on the day off support, displaying renewed buying interest and momentum."
+        }
+      ],
+      "guardrailAdjustments": [
+        {
+          "ticker": "TMGH",
+          "action": "sell",
+          "proposedQty": 150,
+          "finalQty": 150,
+          "kind": "accepted",
+          "reason": "sell booked"
+        },
+        {
+          "ticker": "ETEL",
+          "action": "buy",
+          "proposedQty": 90,
+          "finalQty": 90,
+          "kind": "accepted",
+          "reason": "buy booked"
+        },
+        {
+          "ticker": "FWRY",
+          "action": "buy",
+          "proposedQty": 700,
+          "finalQty": 700,
+          "kind": "accepted",
+          "reason": "buy booked"
+        },
+        {
+          "ticker": "COMI",
+          "action": "hold",
+          "proposedQty": 0,
+          "finalQty": 0,
+          "kind": "accepted",
+          "reason": "hold — no trade"
+        }
+      ],
+      "executedActions": [
+        {
+          "ticker": "TMGH",
+          "action": "sell",
+          "qty": 150,
+          "price": 83.80000305175781,
+          "fees": 12.57
+        },
+        {
+          "ticker": "ETEL",
+          "action": "buy",
+          "qty": 90,
+          "price": 143,
+          "fees": 12.87
+        },
+        {
+          "ticker": "FWRY",
+          "action": "buy",
+          "qty": 700,
+          "price": 17.899999618530273,
+          "fees": 12.53
+        }
+      ],
+      "navBefore": 89787.84,
+      "navAfter": 89749.87,
+      "cash": 51702.87,
+      "error": "openrouter: openrouter: nex-agi/nex-n2.5-mini:free is no longer available on OpenRouter: no provider serves this model anymore. See available models at https://openrouter.ai/models"
     }
   ]
 }

@@ -8217,6 +8217,97 @@
       "navAfter": 92176.67,
       "cash": 43689.07,
       "error": "openrouter: openrouter: nex-agi/nex-n2.5-mini:free is no longer available on OpenRouter: no provider serves this model anymore. See available models at https://openrouter.ai/models"
+    },
+    {
+      "cycleId": "20261220T1341-core-trade",
+      "timestamp": "2026-12-20T13:41:35.771+02:00",
+      "mode": "trade",
+      "session": "market open",
+      "marketSummary": "30 quoted; 5/30 up over 5d; EGX30 50267 (5d -3.8%)",
+      "llmProvider": "gemini",
+      "llmModel": "gemini-flash-latest",
+      "dataProvider": "yahoo",
+      "marketRead": "The EGX30 continues to show broad weakness, down 3.8% over the past 5 days and 6.2% over 20 days as macro sentiment remains cautious. While Telecom Egypt (ETEL) and Commercial International Bank (COMI) exhibit relative strength against the index, Basic Materials and Energy remain under pressure. With a solid cash buffer of approximately 47% of NAV, we prefer to exercise patience and observe price stabilization before committing new capital.",
+      "llmRaw": "{\n  \"marketRead\": \"The EGX30 continues to show broad weakness, down 3.8% over the past 5 days and 6.2% over 20 days as macro sentiment remains cautious. While Telecom Egypt (ETEL) and Commercial International Bank (COMI) exhibit relative strength against the index, Basic Materials and Energy remain under pressure. With a solid cash buffer of approximately 47% of NAV, we prefer to exercise patience and observe price stabilization before committing new capital.\",\n  \"actions\": [\n    {\n      \"ticker\": \"AMOC\",\n      \"action\": \"hold\",\n      \"quantity\": 0,\n      \"rationale\": \"Energy remains in a steep 20-day drawdown; holding current allocation while awaiting signs of volume and price stabilization.\"\n    },\n    {\n      \"ticker\": \"ABUK\",\n      \"action\": \"hold\",\n      \"quantity\": 0,\n      \"rationale\": \"ABUK has stabilized over the last 5 days (+0.2%) despite broader sector weakness; maintaining position for long-term fundamentals.\"\n    },\n    {\n      \"ticker\": \"MFPC\",\n      \"action\": \"hold\",\n      \"quantity\": 0,\n      \"rationale\": \"Fertilizer names remain subdued; keeping position within the combined 20% sector limit without adding or cutting into recent lows.\"\n    },\n    {\n      \"ticker\": \"ETEL\",\n      \"action\": \"hold\",\n      \"quantity\": 0,\n      \"rationale\": \"Position demonstrates solid relative momentum (+5.9% over 5d) and positive unrealized gains; continuing to let the thesis run.\"\n    },\n    {\n      \"ticker\": \"COMI\",\n      \"action\": \"hold\",\n      \"quantity\": 0,\n      \"rationale\": \"CIB is holding key technical levels near 126 EGP and outperforming the benchmark; maintaining core banking exposure.\"\n    }\n  ]\n}",
+      "proposedActions": [
+        {
+          "ticker": "AMOC",
+          "action": "hold",
+          "quantity": 0,
+          "rationale": "Energy remains in a steep 20-day drawdown; holding current allocation while awaiting signs of volume and price stabilization."
+        },
+        {
+          "ticker": "ABUK",
+          "action": "hold",
+          "quantity": 0,
+          "rationale": "ABUK has stabilized over the last 5 days (+0.2%) despite broader sector weakness; maintaining position for long-term fundamentals."
+        },
+        {
+          "ticker": "MFPC",
+          "action": "hold",
+          "quantity": 0,
+          "rationale": "Fertilizer names remain subdued; keeping position within the combined 20% sector limit without adding or cutting into recent lows."
+        },
+        {
+          "ticker": "ETEL",
+          "action": "hold",
+          "quantity": 0,
+          "rationale": "Position demonstrates solid relative momentum (+5.9% over 5d) and positive unrealized gains; continuing to let the thesis run."
+        },
+        {
+          "ticker": "COMI",
+          "action": "hold",
+          "quantity": 0,
+          "rationale": "CIB is holding key technical levels near 126 EGP and outperforming the benchmark; maintaining core banking exposure."
+        }
+      ],
+      "guardrailAdjustments": [
+        {
+          "ticker": "AMOC",
+          "action": "hold",
+          "proposedQty": 0,
+          "finalQty": 0,
+          "kind": "accepted",
+          "reason": "hold — no trade"
+        },
+        {
+          "ticker": "ABUK",
+          "action": "hold",
+          "proposedQty": 0,
+          "finalQty": 0,
+          "kind": "accepted",
+          "reason": "hold — no trade"
+        },
+        {
+          "ticker": "MFPC",
+          "action": "hold",
+          "proposedQty": 0,
+          "finalQty": 0,
+          "kind": "accepted",
+          "reason": "hold — no trade"
+        },
+        {
+          "ticker": "ETEL",
+          "action": "hold",
+          "proposedQty": 0,
+          "finalQty": 0,
+          "kind": "accepted",
+          "reason": "hold — no trade"
+        },
+        {
+          "ticker": "COMI",
+          "action": "hold",
+          "proposedQty": 0,
+          "finalQty": 0,
+          "kind": "accepted",
+          "reason": "hold — no trade"
+        }
+      ],
+      "executedActions": [],
+      "navBefore": 92176.67,
+      "navAfter": 92176.67,
+      "cash": 43689.07,
+      "error": "openrouter: openrouter: nex-agi/nex-n2.5-mini:free is no longer available on OpenRouter: no provider serves this model anymore. See available models at https://openrouter.ai/models"
     }
   ]
 }

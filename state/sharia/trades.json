@@ -844,6 +844,45 @@
       "resultingCash": 85420.47,
       "resultingNav": 99170.47,
       "cycleId": "20261217T1411-sharia-trade"
+    },
+    {
+      "timestamp": "2026-12-20T13:41:35.771+02:00",
+      "ticker": "ETEL",
+      "action": "sell",
+      "qty": 100,
+      "price": 143,
+      "fees": 14.3,
+      "grossValue": 14300,
+      "netCashDelta": 14285.7,
+      "resultingCash": 99706.17,
+      "resultingNav": 99706.17,
+      "cycleId": "20261220T1341-sharia-trade"
+    },
+    {
+      "timestamp": "2026-12-20T13:41:35.771+02:00",
+      "ticker": "ADIB",
+      "action": "buy",
+      "qty": 300,
+      "price": 46.25,
+      "fees": 13.88,
+      "grossValue": 13875,
+      "netCashDelta": -13888.88,
+      "resultingCash": 85817.29,
+      "resultingNav": 99692.29,
+      "cycleId": "20261220T1341-sharia-trade"
+    },
+    {
+      "timestamp": "2026-12-20T13:41:35.771+02:00",
+      "ticker": "EFID",
+      "action": "buy",
+      "qty": 600,
+      "price": 21.600000381469727,
+      "fees": 12.96,
+      "grossValue": 12960,
+      "netCashDelta": -12972.96,
+      "resultingCash": 72844.33,
+      "resultingNav": 99679.33,
+      "cycleId": "20261220T1341-sharia-trade"
     }
   ]
 }

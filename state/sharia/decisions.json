@@ -8402,6 +8402,91 @@
       "navAfter": 99720.47,
       "cash": 85420.47,
       "error": "openrouter: openrouter: nex-agi/nex-n2.5-mini:free is no longer available on OpenRouter: no provider serves this model anymore. See available models at https://openrouter.ai/models"
+    },
+    {
+      "cycleId": "20261220T1341-sharia-trade",
+      "timestamp": "2026-12-20T13:41:35.771+02:00",
+      "mode": "trade",
+      "session": "market open",
+      "marketSummary": "25 quoted; 2/25 up over 5d; EGX30 50267 (5d -5.0%)",
+      "llmProvider": "gemini",
+      "llmModel": "gemini-flash-latest",
+      "dataProvider": "yahoo",
+      "marketRead": "The EGX30 continues to show broad weakness (-5.0% over 5 days), yet clear relative strength has emerged in select high-conviction names. With ETEL exceeding our +2.5% soft take-profit target at +3.9% and touching its 20-day high, we lock in swing gains. Capital is redeployed into fresh momentum and resilient counter-trend setups in ADIB and EFID.",
+      "llmRaw": "{\n  \"marketRead\": \"The EGX30 continues to show broad weakness (-5.0% over 5 days), yet clear relative strength has emerged in select high-conviction names. With ETEL exceeding our +2.5% soft take-profit target at +3.9% and touching its 20-day high, we lock in swing gains. Capital is redeployed into fresh momentum and resilient counter-trend setups in ADIB and EFID.\",\n  \"actions\": [\n    {\n      \"ticker\": \"ETEL\",\n      \"action\": \"sell\",\n      \"quantity\": 100,\n      \"rationale\": \"Take profit on the full position after a +3.9% gain in 1 trading day, reaching its 20-day high and hitting our target exit zone.\"\n    },\n    {\n      \"ticker\": \"ADIB\",\n      \"action\": \"buy\",\n      \"quantity\": 300,\n      \"rationale\": \"Bouncing sharply (+4.4% 1d) off its 20-day low with relative strength in the resilient Financials sector.\"\n    },\n    {\n      \"ticker\": \"EFID\",\n      \"action\": \"buy\",\n      \"quantity\": 600,\n      \"rationale\": \"Demonstrating defensive strength and upward momentum (+3.3% 1d, +2.9% 10d) pushing towards its 20-day high despite broader market pressure.\"\n    }\n  ]\n}",
+      "proposedActions": [
+        {
+          "ticker": "ETEL",
+          "action": "sell",
+          "quantity": 100,
+          "rationale": "Take profit on the full position after a +3.9% gain in 1 trading day, reaching its 20-day high and hitting our target exit zone."
+        },
+        {
+          "ticker": "ADIB",
+          "action": "buy",
+          "quantity": 300,
+          "rationale": "Bouncing sharply (+4.4% 1d) off its 20-day low with relative strength in the resilient Financials sector."
+        },
+        {
+          "ticker": "EFID",
+          "action": "buy",
+          "quantity": 600,
+          "rationale": "Demonstrating defensive strength and upward momentum (+3.3% 1d, +2.9% 10d) pushing towards its 20-day high despite broader market pressure."
+        }
+      ],
+      "guardrailAdjustments": [
+        {
+          "ticker": "ETEL",
+          "action": "sell",
+          "proposedQty": 100,
+          "finalQty": 100,
+          "kind": "accepted",
+          "reason": "sell booked"
+        },
+        {
+          "ticker": "ADIB",
+          "action": "buy",
+          "proposedQty": 300,
+          "finalQty": 300,
+          "kind": "accepted",
+          "reason": "buy booked"
+        },
+        {
+          "ticker": "EFID",
+          "action": "buy",
+          "proposedQty": 600,
+          "finalQty": 600,
+          "kind": "accepted",
+          "reason": "buy booked"
+        }
+      ],
+      "executedActions": [
+        {
+          "ticker": "ETEL",
+          "action": "sell",
+          "qty": 100,
+          "price": 143,
+          "fees": 14.3
+        },
+        {
+          "ticker": "ADIB",
+          "action": "buy",
+          "qty": 300,
+          "price": 46.25,
+          "fees": 13.88
+        },
+        {
+          "ticker": "EFID",
+          "action": "buy",
+          "qty": 600,
+          "price": 21.600000381469727,
+          "fees": 12.96
+        }
+      ],
+      "navBefore": 99720.47,
+      "navAfter": 99679.33,
+      "cash": 72844.33,
+      "error": "openrouter: openrouter: nex-agi/nex-n2.5-mini:free is no longer available on OpenRouter: no provider serves this model anymore. See available models at https://openrouter.ai/models"
     }
   ]
 }

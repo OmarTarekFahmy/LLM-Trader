@@ -1,15 +1,21 @@
 {
-  "cash": 85420.47,
+  "cash": 72844.33,
   "holdings": [
     {
-      "ticker": "ETEL",
-      "qty": 100,
-      "avgCost": 137.64,
-      "openedAt": "2026-12-17T14:11:35.382+02:00"
+      "ticker": "ADIB",
+      "qty": 300,
+      "avgCost": 46.3,
+      "openedAt": "2026-12-20T13:41:35.771+02:00"
+    },
+    {
+      "ticker": "EFID",
+      "qty": 600,
+      "avgCost": 21.62,
+      "openedAt": "2026-12-20T13:41:35.771+02:00"
     }
   ],
-  "nav": 99720.47,
+  "nav": 99679.33,
   "inceptionDate": "2026-09-09T17:11:57.910+03:00",
   "inceptionBenchmarkIndexLevel": 56500.69921875,
-  "lastUpdated": "2026-12-20T13:27:29.578+02:00"
+  "lastUpdated": "2026-12-20T13:41:35.771+02:00"
 }

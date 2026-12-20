@@ -1039,6 +1039,45 @@
       "resultingCash": 64570.84,
       "resultingNav": 89023.34,
       "cycleId": "20261217T1411-swing-trade"
+    },
+    {
+      "timestamp": "2026-12-20T13:41:35.771+02:00",
+      "ticker": "TMGH",
+      "action": "sell",
+      "qty": 150,
+      "price": 83.80000305175781,
+      "fees": 12.57,
+      "grossValue": 12570,
+      "netCashDelta": 12557.43,
+      "resultingCash": 77128.27,
+      "resultingNav": 89775.27,
+      "cycleId": "20261220T1341-swing-trade"
+    },
+    {
+      "timestamp": "2026-12-20T13:41:35.771+02:00",
+      "ticker": "ETEL",
+      "action": "buy",
+      "qty": 90,
+      "price": 143,
+      "fees": 12.87,
+      "grossValue": 12870,
+      "netCashDelta": -12882.87,
+      "resultingCash": 64245.4,
+      "resultingNav": 89762.4,
+      "cycleId": "20261220T1341-swing-trade"
+    },
+    {
+      "timestamp": "2026-12-20T13:41:35.771+02:00",
+      "ticker": "FWRY",
+      "action": "buy",
+      "qty": 700,
+      "price": 17.899999618530273,
+      "fees": 12.53,
+      "grossValue": 12530,
+      "netCashDelta": -12542.53,
+      "resultingCash": 51702.87,
+      "resultingNav": 89749.87,
+      "cycleId": "20261220T1341-swing-trade"
     }
   ]
 }
