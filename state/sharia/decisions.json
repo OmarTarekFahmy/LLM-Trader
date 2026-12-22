@@ -8754,6 +8754,25 @@
       "navAfter": 99664.66,
       "cash": 58164.66,
       "error": null
+    },
+    {
+      "cycleId": "20261222T1517-sharia-eod",
+      "timestamp": "2026-12-22T15:17:36.987+02:00",
+      "mode": "eod",
+      "session": "end-of-day wrap-up",
+      "marketSummary": "25 quoted; 16/25 up over 5d; EGX30 50609 (5d 0.3%)",
+      "llmProvider": null,
+      "llmModel": null,
+      "dataProvider": "yahoo",
+      "marketRead": "End of day. NAV 99543 EGP (-0.46% since inception), cash 58165, 3 holding(s). No trade decision in the EOD cycle.",
+      "llmRaw": null,
+      "proposedActions": [],
+      "guardrailAdjustments": [],
+      "executedActions": [],
+      "navBefore": 99542.91,
+      "navAfter": 99542.91,
+      "cash": 58164.66,
+      "error": null
     }
   ]
 }

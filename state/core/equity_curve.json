@@ -2047,6 +2047,14 @@
       "cash": 43689.07,
       "benchmarkNav": 89030.58,
       "indexLevel": 50302.8984375
+    },
+    {
+      "timestamp": "2026-12-22T15:17:36.987+02:00",
+      "cycleId": "20261222T1517-core-eod",
+      "nav": 92805.12,
+      "cash": 43689.07,
+      "benchmarkNav": 89572.88,
+      "indexLevel": 50609.30078125
     }
   ]
 }
